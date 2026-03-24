@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Accueil from './pages/Accueil.jsx'
 import Connexion from './pages/Connexion.jsx'
 import Apropos from './pages/Apropos.jsx'
+import Inscription from './pages/Inscription.jsx'
 import './App.css'
 
 function App() {
@@ -13,6 +14,8 @@ function App() {
         return <Accueil setCurrentPage={setCurrentPage} />
       case 'connexion':
         return <Connexion setCurrentPage={setCurrentPage} />
+      case 'inscription':
+        return <Inscription setCurrentPage={setCurrentPage} />
       case 'apropos':
         return <Apropos setCurrentPage={setCurrentPage} />
       default:
