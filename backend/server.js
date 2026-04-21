@@ -1,5 +1,7 @@
 const express = require('express');
+const cors = require('cors');
 const app = express();
+app.use(cors());
 const authRoutes = require('./auth'); // Ajoute ça en haut
 const dashboardRoutes = require('./api/dashboard');
 app.use(express.json()); // Pour que l'app comprenne le format JSON
